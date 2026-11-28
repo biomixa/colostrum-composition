@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Colostrum vs Mature Milk — Composition by the Hour (data)</title>
+<meta name="description" content="How bovine colostrum differs from regular milk: protein, fat, lactose, minerals, vitamins, IgG, IgA, IgM, IGF-1, TGF-β and oligosaccharides, with IgG by hours after calving. Sourced tables, CSV and JSON.">
+<link rel="canonical" href="https://biomixa.github.io/colostrum-composition/">
+<meta property="og:type" content="website"><meta property="og:title" content="Colostrum vs Mature Milk — Composition by the Hour (data)"><meta property="og:description" content="How bovine colostrum differs from regular milk: protein, fat, lactose, minerals, vitamins, IgG, IgA, IgM, IGF-1, TGF-β and oligosaccharides, with IgG by hours after calving. Sourced tables, CSV and JSON."><meta property="og:url" content="https://biomixa.github.io/colostrum-composition/">
+<meta name="twitter:card" content="summary">
+<meta name="author" content="BIOMIXA">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%2324513a'/><text x='32' y='45' text-anchor='middle' font-family='Georgia, 'Times New Roman', serif' font-size='40' font-weight='700' fill='%23f7f3ea'>B</text></svg>
+">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f3ea;--surface:#fffdf8;--ink:#1d2a22;--muted:#5b6a60;--line:#e2dccd;--accent:#24513a;--accent-2:#b8860b;--cream:#f1e6c8;
+--r:10px;--max:1180px;--font:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--serif:"Fraunces",Georgia,serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#141a16;--surface:#1b231e;--ink:#ece8dd;--muted:#a3aea6;--line:#2c3830;--accent:#8fc4a5;--accent-2:#e0b860;--cream:#2a2a1f}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--font)}
+a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thickness:2px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px;border-radius:4px}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:8px;background:var(--surface);padding:8px 12px;z-index:9}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+header.top{border-bottom:1px solid var(--line);background:var(--surface)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font:600 18px/1 var(--serif);color:var(--ink);text-decoration:none;letter-spacing:.02em}
+.brand svg{width:30px;height:30px}
+nav.main{display:flex;gap:18px;flex-wrap:wrap;font-size:15px}nav.main a{color:var(--ink);text-decoration:none}nav.main a:hover{color:var(--accent);text-decoration:underline}
+.hero{padding:56px 0 28px}
+.eyebrow{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-2);font-weight:600;margin:0 0 10px}
+h1{font:600 clamp(32px,5vw,52px)/1.08 var(--serif);margin:0 0 16px;letter-spacing:-.01em;max-width:20ch}
+h2{font:600 clamp(22px,3vw,30px)/1.2 var(--serif);margin:48px 0 12px}
+h3{font:600 18px/1.3 var(--font);margin:24px 0 6px}
+.lede{font-size:19px;color:var(--muted);max-width:68ch;margin:0}
+.meta{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0 0}
+.pill{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 14px;font-size:14px;color:var(--ink);text-decoration:none}
+a.pill:hover{border-color:var(--accent)}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:8px;background:var(--accent);color:var(--surface);font-weight:600;text-decoration:none}
+.btn:hover{filter:brightness(1.08)}
+.prose{max-width:72ch}.prose p,.prose li{color:var(--ink)}
+.band{background:var(--cream);border-radius:var(--r);padding:22px 24px;margin:28px 0}
+.band p{margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px;margin:20px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:20px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.card h3{margin:0}.card p{margin:0;color:var(--muted);font-size:15px}.card .go{margin-top:auto;font-weight:600}
+.controls{display:flex;gap:12px;flex-wrap:wrap;align-items:end;margin:18px 0}
+.controls label{display:flex;flex-direction:column;font-size:13px;color:var(--muted);gap:4px}
+.controls input,.controls select{font:inherit;font-size:15px;padding:9px 12px;min-height:44px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);min-width:0}
+.controls input[type=search]{width:min(380px,100%)}
+.count{font-size:14px;color:var(--muted);margin-left:auto}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+thead th{position:sticky;top:0;background:var(--surface);font-weight:600;white-space:nowrap}
+th button{all:unset;cursor:pointer;display:inline-flex;gap:4px;align-items:center}
+th button::after{content:"↕";color:var(--muted);font-size:12px}
+th[aria-sort=ascending] button::after{content:"↑";color:var(--accent)}th[aria-sort=descending] button::after{content:"↓";color:var(--accent)}
+tbody tr:hover{background:var(--bg)}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.tag{display:inline-block;font-size:12.5px;padding:2px 8px;border-radius:999px;background:var(--cream);white-space:nowrap}
+dl.gloss{margin:0}
+.term{border-top:1px solid var(--line);padding:22px 0;display:grid;grid-template-columns:minmax(180px,260px) 1fr;gap:6px 32px}
+.term dt{font:600 19px/1.3 var(--serif)}.term dt .cat{display:block;font:500 12px/1.6 var(--font);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+.term dd{margin:0}.term dd p{margin:0 0 8px}.term .src{font-size:13.5px;color:var(--muted)}
+.az{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0}.az a{min-width:36px;min-height:36px;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:8px;text-decoration:none;background:var(--surface)}
+.chart{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px;position:relative}
+.chart svg{width:100%;height:auto;display:block}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;padding:6px 10px;border-radius:6px;opacity:0;transition:opacity .12s;white-space:nowrap}
+.note{font-size:14px;color:var(--muted)}
+footer.foot{margin-top:72px;border-top:1px solid var(--line);background:var(--surface);padding:36px 0 44px;font-size:14.5px}
+footer.foot .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+footer.foot h2{font:600 15px/1.3 var(--font);margin:0 0 10px}
+footer.foot ul{list-style:none;margin:0;padding:0}footer.foot li{margin:6px 0}
+.disc{font-size:13px;color:var(--muted);margin-top:28px;max-width:90ch}
+@media (max-width:640px){nav.main{gap:4px 14px;font-size:14px}header.top .wrap{padding-top:10px;padding-bottom:10px}.term{grid-template-columns:1fr}.hero{padding:36px 0 16px}.count{margin-left:0}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "Bovine colostrum vs mature milk: composition tables", "description": "Published values for protein, fat, lactose, minerals, vitamins, immunoglobulins, growth factors and oligosaccharides in bovine colostrum and mature milk, plus IgG by hours after calving.", "url": "https://biomixa.github.io/colostrum-composition/", "license": "https://creativecommons.org/licenses/by/4.0/", "creator": {"@type": "Organization", "name": "BIOMIXA", "url": "https://biomixa.com/"}, "isAccessibleForFree": true, "citation": ["https://pubmed.ncbi.nlm.nih.gov/33477653/", "https://pubmed.ncbi.nlm.nih.gov/41925999/", "https://pubmed.ncbi.nlm.nih.gov/9682131/", "https://pubmed.ncbi.nlm.nih.gov/9530609/", "https://pubmed.ncbi.nlm.nih.gov/38612369/"], "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://biomixa.github.io/colostrum-composition/data/colostrum-composition.json"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="https://biomixa.com/"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#24513a"/><text x="32" y="45" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="700" fill="#f7f3ea">B</text></svg>
+<span>BIOMIXA</span></a>
+<nav class="main" aria-label="Main">
+<a href="https://biomixa.github.io/">Open colostrum resources</a>
+<a href="https://biomixa.com/blogs/news/what-is-bovine-colostrum">What is bovine colostrum?</a>
+<a href="https://biomixa.com/blogs/news/">BIOMIXA blog</a>
+<a href="https://github.com/biomixa">GitHub</a>
+</nav></div></header>
+<main id="main" class="wrap">
+<section class="hero">
+<p class="eyebrow">Open data · composition</p>
+<h1>Bovine Colostrum vs Mature Milk</h1>
+<p class="lede">What is actually in the first milk, how it compares with regular cow’s milk, and how quickly it changes in the hours after calving — every number from a published paper.</p>
+<div class="meta"><a class="pill" href="data/colostrum-composition.json">All tables (JSON)</a><a class="pill" href="data/colostrum-vs-mature-milk.csv">CSV</a><span class="pill">5 sources</span><span class="pill">CC BY 4.0</span></div>
+</section>
+
+<div class="band"><p><b>The short version.</b> Compared with regular milk, bovine colostrum has about four to five times the protein, roughly 100 times the immunoglobulins and about half the lactose — and most of that difference fades within the first one to two days after calving.</p></div>
+
+<h2>IgG falls fast after calving</h2>
+<p class="prose">Immunoglobulin G is the antibody most colostrum labels report. In the time-course data below it drops by about 40% between 6 and 12 hours, and by 24 hours is down to roughly one-sixth of the level at calving. That is why the timing of collection is a fair question to ask any colostrum maker — <a href="https://biomixa.com/">BIOMIXA</a> collects within the first 6 hours.</p>
+<figure class="chart" id="chart"><svg viewBox="0 0 640 300" role="img" aria-labelledby="ct cd"><title id="ct">IgG in bovine colostrum by hours after calving</title><desc id="cd">IgG falls from 64.4 mg/mL at calving to 59.9 at 6 hours, 34.7 at 12 hours, 10.3 at 24 hours, 5.7 at 48 hours and 3.1 at 72 hours.</desc><line x1="48" x2="620" y1="260.0" y2="260.0" stroke="var(--line)" stroke-width="1"/><text x="40" y="264.0" text-anchor="end" font-size="12" fill="var(--muted)">0</text><line x1="48" x2="620" y1="191.4" y2="191.4" stroke="var(--line)" stroke-width="1"/><text x="40" y="195.4" text-anchor="end" font-size="12" fill="var(--muted)">20</text><line x1="48" x2="620" y1="122.9" y2="122.9" stroke="var(--line)" stroke-width="1"/><text x="40" y="126.9" text-anchor="end" font-size="12" fill="var(--muted)">40</text><line x1="48" x2="620" y1="54.3" y2="54.3" stroke="var(--line)" stroke-width="1"/><text x="40" y="58.3" text-anchor="end" font-size="12" fill="var(--muted)">60</text><text x="48" y="12" font-size="12" fill="var(--muted)">IgG, mg/mL</text><text x="48.0" y="280" text-anchor="middle" font-size="12" fill="var(--muted)">0 h</text><text x="95.7" y="280" text-anchor="middle" font-size="12" fill="var(--muted)">6 h</text><text x="143.3" y="280" text-anchor="middle" font-size="12" fill="var(--muted)">12 h</text><text x="238.7" y="280" text-anchor="middle" font-size="12" fill="var(--muted)">24 h</text><text x="429.3" y="280" text-anchor="middle" font-size="12" fill="var(--muted)">48 h</text><text x="620.0" y="280" text-anchor="middle" font-size="12" fill="var(--muted)">72 h</text><path d="M48.0,39.2 L95.7,54.6 L143.3,141.0 L238.7,224.7 L429.3,240.5 L620.0,249.4" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linejoin="round"/><g class="pt" data-tip="0 h after calving: IgG 64.4 mg/mL"><circle cx="48.0" cy="39.2" r="16" fill="transparent"/><circle cx="48.0" cy="39.2" r="4.5" fill="var(--accent)" stroke="var(--surface)" stroke-width="2"/></g><g class="pt" data-tip="6 h after calving: IgG 59.9 mg/mL"><circle cx="95.7" cy="54.6" r="16" fill="transparent"/><circle cx="95.7" cy="54.6" r="4.5" fill="var(--accent)" stroke="var(--surface)" stroke-width="2"/></g><g class="pt" data-tip="12 h after calving: IgG 34.7 mg/mL"><circle cx="143.3" cy="141.0" r="16" fill="transparent"/><circle cx="143.3" cy="141.0" r="4.5" fill="var(--accent)" stroke="var(--surface)" stroke-width="2"/></g><g class="pt" data-tip="24 h after calving: IgG 10.3 mg/mL"><circle cx="238.7" cy="224.7" r="16" fill="transparent"/><circle cx="238.7" cy="224.7" r="4.5" fill="var(--accent)" stroke="var(--surface)" stroke-width="2"/></g><g class="pt" data-tip="48 h after calving: IgG 5.7 mg/mL"><circle cx="429.3" cy="240.5" r="16" fill="transparent"/><circle cx="429.3" cy="240.5" r="4.5" fill="var(--accent)" stroke="var(--surface)" stroke-width="2"/></g><g class="pt" data-tip="72 h after calving: IgG 3.1 mg/mL"><circle cx="620.0" cy="249.4" r="16" fill="transparent"/><circle cx="620.0" cy="249.4" r="4.5" fill="var(--accent)" stroke="var(--surface)" stroke-width="2"/></g><text x="58.0" y="31.2" font-size="12.5" fill="var(--ink)">64.4 at calving</text><text x="248.7" y="214.7" font-size="12.5" fill="var(--ink)">10.3 at 24 h</text></svg><div class="tip" id="tip" role="status"></div>
+<figcaption class="note">Source: <a href="https://pubmed.ncbi.nlm.nih.gov/41925999/">Riaz et al. 2026, Food Sci Anim Resour 46, Table 1</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13047012/">free full text</a>. Hover or tap a point for the value; the table below has every number.</figcaption></figure>
+
+<h3>Composition by hours after calving</h3>
+<div class="tbl"><table data-sortable><thead><tr><th data-type="num" aria-sort="ascending"><button>Hours</button></th><th data-type="num"><button>IgG, mg/mL</button></th><th data-type="num"><button>IgA, mg/mL</button></th><th data-type="num"><button>IgM, mg/mL</button></th><th data-type="num"><button>Protein %</button></th><th data-type="num"><button>Casein %</button></th><th data-type="num"><button>Fat %</button></th><th data-type="num"><button>Lactose %</button></th></tr></thead><tbody><tr><td class="num">0</td><td class="num">64.4</td><td class="num">13.1</td><td class="num">8.4</td><td class="num">16.8</td><td class="num">4.1</td><td class="num">6.7</td><td class="num">2.9</td></tr><tr><td class="num">6</td><td class="num">59.9</td><td class="num">11.4</td><td class="num">7.3</td><td class="num">11.7</td><td class="num">3.5</td><td class="num">6.1</td><td class="num">3.5</td></tr><tr><td class="num">12</td><td class="num">34.7</td><td class="num">9.3</td><td class="num">4.8</td><td class="num">6.3</td><td class="num">3.1</td><td class="num">4.4</td><td class="num">3.9</td></tr><tr><td class="num">24</td><td class="num">10.3</td><td class="num">5.0</td><td class="num">3.5</td><td class="num">5.5</td><td class="num">2.9</td><td class="num">4.1</td><td class="num">4.1</td></tr><tr><td class="num">48</td><td class="num">5.7</td><td class="num">3.8</td><td class="num">2.7</td><td class="num">4.8</td><td class="num">2.8</td><td class="num">3.9</td><td class="num">4.2</td></tr><tr><td class="num">72</td><td class="num">3.1</td><td class="num">4.1</td><td class="num">3.1</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">—</td></tr></tbody></table></div>
+<p class="note">Source: <a href="https://pubmed.ncbi.nlm.nih.gov/41925999/">Riaz et al. 2026, Food Sci Anim Resour 46, Table 1</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13047012/">free full text</a>. “—” = not reported. <a href="data/colostrum-by-hour.csv">Download CSV</a>.</p>
+
+<h2>Bovine colostrum vs mature milk</h2>
+<div class="tbl"><table><thead><tr><th>Component</th><th>Unit</th><th>Bovine colostrum</th><th>Mature milk</th></tr></thead><tbody><tr><th colspan="4" scope="rowgroup" style="background:var(--cream)">Macronutrients</th></tr><tr><td>Total solids</td><td>%</td><td class="num"><b>24–28</b></td><td class="num">12.9</td></tr><tr><td>Fat</td><td>%</td><td class="num"><b>6–7</b></td><td class="num">3.6–4.0</td></tr><tr><td>Protein</td><td>%</td><td class="num"><b>14–16</b></td><td class="num">3.1–3.2</td></tr><tr><td>Casein</td><td>%</td><td class="num"><b>4.8</b></td><td class="num">2.5–2.6</td></tr><tr><td>Albumin</td><td>%</td><td class="num"><b>6.0</b></td><td class="num">0.4–0.5</td></tr><tr><td>Total immunoglobulin</td><td>mg/mL</td><td class="num"><b>42–90</b></td><td class="num">0.4–0.9</td></tr><tr><td>Lactose</td><td>%</td><td class="num"><b>2–3</b></td><td class="num">4.7–5.0</td></tr><tr><th colspan="4" scope="rowgroup" style="background:var(--cream)">Minerals</th></tr><tr><td>Calcium</td><td>g/kg</td><td class="num"><b>2.6–4.7</b></td><td class="num">1.2–1.3</td></tr><tr><td>Phosphorus</td><td>g/kg</td><td class="num"><b>4.5</b></td><td class="num">0.9–1.2</td></tr><tr><td>Potassium</td><td>g/kg</td><td class="num"><b>1.4–2.8</b></td><td class="num">1.5–1.7</td></tr><tr><td>Sodium</td><td>g/kg</td><td class="num"><b>0.7–1.1</b></td><td class="num">0.4</td></tr><tr><td>Magnesium</td><td>g/kg</td><td class="num"><b>0.4–0.7</b></td><td class="num">0.1</td></tr><tr><td>Zinc</td><td>mg/kg</td><td class="num"><b>11.6–38.1</b></td><td class="num">3.0–6.0</td></tr><tr><th colspan="4" scope="rowgroup" style="background:var(--cream)">Vitamins</th></tr><tr><td>Thiamin (B1)</td><td>µg/mL</td><td class="num"><b>0.58–0.90</b></td><td class="num">0.4–0.5</td></tr><tr><td>Riboflavin (B2)</td><td>µg/mL</td><td class="num"><b>4.55–4.83</b></td><td class="num">1.5–1.7</td></tr><tr><td>Niacin (B3)</td><td>µg/mL</td><td class="num"><b>0.34–0.96</b></td><td class="num">0.8–0.9</td></tr><tr><td>Cobalamin (B12)</td><td>µg/mL</td><td class="num"><b>0.05–0.60</b></td><td class="num">0.004–0.006</td></tr><tr><td>Vitamin A</td><td>µg/100 mL</td><td class="num"><b>25</b></td><td class="num">34</td></tr><tr><td>Vitamin D</td><td>IU/g fat</td><td class="num"><b>0.89–1.81</b></td><td class="num">0.41</td></tr><tr><td>Tocopherol (E)</td><td>µg/g</td><td class="num"><b>2.92–5.63</b></td><td class="num">0.06</td></tr><tr><th colspan="4" scope="rowgroup" style="background:var(--cream)">Immunoglobulins</th></tr><tr><td>IgG1</td><td>g/L</td><td class="num"><b>34.0–87.0</b></td><td class="num">0.31–0.40</td></tr><tr><td>IgG2</td><td>g/L</td><td class="num"><b>1.6–6.0</b></td><td class="num">0.03–0.08</td></tr><tr><td>IgA</td><td>g/L</td><td class="num"><b>3.2–6.2</b></td><td class="num">0.04–0.06</td></tr><tr><td>IgM</td><td>g/L</td><td class="num"><b>3.7–6.1</b></td><td class="num">0.03–0.06</td></tr><tr><th colspan="4" scope="rowgroup" style="background:var(--cream)">Antimicrobial proteins</th></tr><tr><td>Lactoferrin</td><td>g/L</td><td class="num"><b>1.5–5</b></td><td class="num">0.02–0.75</td></tr><tr><td>Lactoperoxidase</td><td>mg/L</td><td class="num"><b>11–45</b></td><td class="num">13–30</td></tr><tr><td>Lysozyme</td><td>mg/L</td><td class="num"><b>0.14–0.7</b></td><td class="num">0.07–0.6</td></tr></tbody></table></div>
+<p class="note">Source: <a href="https://pubmed.ncbi.nlm.nih.gov/33477653/">Playford &amp; Weiser 2021, Nutrients 13(1):265, Table 1</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7831509/">free full text</a>. Ranges reflect differences between cows, breeds and studies. <a href="data/colostrum-vs-mature-milk.csv">Download CSV</a>.</p>
+
+<h2>Growth factors: first vs fifth milking</h2>
+<div class="tbl"><table><thead><tr><th>Factor</th><th>Unit</th><th>First milking</th><th>Fifth milking</th><th>Source</th></tr></thead><tbody><tr><td>IGF-1</td><td>ng/mL</td><td class="num"><b>248–1,850</b></td><td class="num">27.0–101</td><td><a href="https://pubmed.ncbi.nlm.nih.gov/9682131/">Ginjala &amp; Pakkanen 1998, J Immunoassay</a></td></tr><tr><td>TGF-β1</td><td>ng/mL</td><td class="num"><b>12.4–42.6</b></td><td class="num">0.80–3.49</td><td><a href="https://pubmed.ncbi.nlm.nih.gov/9682131/">Ginjala &amp; Pakkanen 1998, J Immunoassay</a></td></tr><tr><td>TGF-β2 (activated)</td><td>ng/mL</td><td class="num"><b>150–1,150</b></td><td class="num">12–71</td><td><a href="https://pubmed.ncbi.nlm.nih.gov/9530609/">Pakkanen 1998, J Immunoassay</a></td></tr></tbody></table></div>
+<p class="note">In both studies the growth factors fell in step with total protein. More than 90% of TGF-β2 in colostrum is in an inactive (latent) form; the values shown are after acid activation. <a href="data/growth-factors-by-milking.csv">Download CSV</a>.</p>
+
+<h2>Oligosaccharides</h2>
+<div class="tbl"><table><thead><tr><th>Oligosaccharide</th><th>Raw colostrum, mg/L</th><th>Mature milk, mg/L</th></tr></thead><tbody><tr><td>3′-Sialyllactose (3′SL)</td><td class="num"><b>341–867</b></td><td class="num">42–114</td></tr><tr><td>6′-Sialyllactose (6′SL)</td><td class="num"><b>103–243</b></td><td class="num">17–89</td></tr><tr><td>6′-Sialyllactosamine (6′SLN)</td><td class="num"><b>117–239</b></td><td class="num">11–170</td></tr><tr><td>Disialyllactose (DSL)</td><td class="num"><b>84–520</b></td><td class="num">4–38</td></tr></tbody></table></div>
+<p class="note">Source: <a href="https://pubmed.ncbi.nlm.nih.gov/38612369/">Silva et al. 2024, Animals 14(7):1130, Table 6</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11010951/">free full text</a>. <a href="data/oligosaccharides.csv">Download CSV</a>.</p>
+
+<section class="prose">
+<h2>Reading these numbers</h2>
+<p>All values describe <b>liquid</b> colostrum and milk straight from the cow. A dried powder is a different thing: once the water is gone, nutrients are concentrated, and processing (pasteurization, defatting, drying) can change them. That is why supplement labels state IgG as a percentage of the powder instead of mg/mL — the guide to <a href="https://biomixa.com/blogs/news/reading-a-colostrum-label">reading a colostrum label</a> explains how to compare the two. Terms used on this page are defined in the <a href="https://biomixa.github.io/colostrum-glossary/">Colostrum Glossary</a>, and the human studies are listed in the <a href="https://biomixa.github.io/colostrum-research-index/">Research Index</a>.</p>
+<p>Composition varies a lot. A 2024 review that pooled studies from the U.S., Europe, India and Iran found average total solids from about 21% to 28% and average protein from about 13% to 24%, depending on breed, region and test method (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11010951/">Silva et al. 2024, Table 1</a>).</p>
+<h2>Reuse</h2>
+<p>Tables compiled by BIOMIXA from the cited papers and released under CC BY 4.0. Please cite the original papers alongside this page. Files: <a href="data/colostrum-composition.json">all tables as JSON</a>. Source on <a href="https://github.com/biomixa/colostrum-composition">GitHub</a>.</p>
+</section>
+</main>
+<footer class="foot"><div class="wrap">
+<div class="cols">
+<div><h2>About this resource</h2><p>Made and maintained by <a href="https://biomixa.com/">BIOMIXA</a>, a small company in Irvine, California that makes grass-fed bovine colostrum powder from colostrum collected within the first six hours after calving. Data is free to reuse under CC BY 4.0 — please credit “BIOMIXA” and link back.</p></div>
+<div><h2>Read next</h2><ul>
+<li><a href="https://biomixa.com/blogs/news/what-is-bovine-colostrum">What bovine colostrum is</a></li>
+<li><a href="https://biomixa.com/blogs/news/reading-a-colostrum-label">How to read a colostrum label</a></li>
+<li><a href="https://biomixa.com/blogs/news/third-party-testing">Why third-party testing matters</a></li>
+<li><a href="https://biomixa.com/blogs/news/how-much-colostrum-per-day">How much colostrum per day</a></li>
+</ul></div>
+<div><h2>More free resources</h2><ul>
+<li><a href="https://biomixa.github.io/colostrum-research-index/">Colostrum Research Index</a></li><li><a href="https://biomixa.github.io/colostrum-glossary/">Colostrum Glossary</a></li><li><a href="https://biomixa.github.io/colostrum-composition/">Colostrum vs Mature Milk</a></li>
+<li><a href="https://github.com/biomixa">Source on GitHub</a></li>
+</ul></div>
+</div>
+<p class="disc">These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease. Not medical advice — talk to your doctor, especially if pregnant, nursing, or allergic to dairy.</p>
+<p class="disc">© 2026 BIOMIXA · <a href="https://biomixa.com/">biomixa.com</a></p>
+</div></footer>
+<script>
+(function(){
+document.querySelectorAll('table[data-sortable]').forEach(function(t){
+ var ths=t.querySelectorAll('thead th');
+ ths.forEach(function(th,i){var b=th.querySelector('button');if(!b)return;b.addEventListener('click',function(){
+  var asc=th.getAttribute('aria-sort')!=='ascending';ths.forEach(function(x){x.removeAttribute('aria-sort')});th.setAttribute('aria-sort',asc?'ascending':'descending');
+  var tb=t.tBodies[0],rows=[].slice.call(tb.rows);var num=th.dataset.type==='num';
+  rows.sort(function(a,b){var x=a.cells[i].dataset.v||a.cells[i].textContent.trim(),y=b.cells[i].dataset.v||b.cells[i].textContent.trim();
+   if(num){x=parseFloat(x);y=parseFloat(y);if(isNaN(x))x=-1;if(isNaN(y))y=-1;return asc?x-y:y-x}return asc?x.localeCompare(y):y.localeCompare(x)});
+  rows.forEach(function(r){tb.appendChild(r)})})});
+});
+})();
+</script><script>(function(){var c=document.getElementById('chart'),tip=document.getElementById('tip');
+c.querySelectorAll('.pt').forEach(function(g){function show(){var r=c.getBoundingClientRect(),b=g.getBoundingClientRect();tip.textContent=g.dataset.tip;tip.style.left=Math.min(b.left-r.left+b.width/2+10,r.width-tip.offsetWidth-8)+'px';tip.style.top=(b.top-r.top-30)+'px';tip.style.opacity=1}
+g.addEventListener('mouseenter',show);g.addEventListener('click',show);g.addEventListener('mouseleave',function(){tip.style.opacity=0})})})();</script>
+</body>
+</html>

@@ -1,0 +1,329 @@
+{
+ "name": "Bovine colostrum vs mature milk composition",
+ "publisher": "BIOMIXA",
+ "license": "CC-BY-4.0",
+ "tables": {
+  "colostrum_vs_mature_milk": [
+   {
+    "group": "Macronutrients",
+    "component": "Total solids",
+    "unit": "%",
+    "bovine_colostrum": "24–28",
+    "mature_milk": "12.9"
+   },
+   {
+    "group": "Macronutrients",
+    "component": "Fat",
+    "unit": "%",
+    "bovine_colostrum": "6–7",
+    "mature_milk": "3.6–4.0"
+   },
+   {
+    "group": "Macronutrients",
+    "component": "Protein",
+    "unit": "%",
+    "bovine_colostrum": "14–16",
+    "mature_milk": "3.1–3.2"
+   },
+   {
+    "group": "Macronutrients",
+    "component": "Casein",
+    "unit": "%",
+    "bovine_colostrum": "4.8",
+    "mature_milk": "2.5–2.6"
+   },
+   {
+    "group": "Macronutrients",
+    "component": "Albumin",
+    "unit": "%",
+    "bovine_colostrum": "6.0",
+    "mature_milk": "0.4–0.5"
+   },
+   {
+    "group": "Macronutrients",
+    "component": "Total immunoglobulin",
+    "unit": "mg/mL",
+    "bovine_colostrum": "42–90",
+    "mature_milk": "0.4–0.9"
+   },
+   {
+    "group": "Macronutrients",
+    "component": "Lactose",
+    "unit": "%",
+    "bovine_colostrum": "2–3",
+    "mature_milk": "4.7–5.0"
+   },
+   {
+    "group": "Minerals",
+    "component": "Calcium",
+    "unit": "g/kg",
+    "bovine_colostrum": "2.6–4.7",
+    "mature_milk": "1.2–1.3"
+   },
+   {
+    "group": "Minerals",
+    "component": "Phosphorus",
+    "unit": "g/kg",
+    "bovine_colostrum": "4.5",
+    "mature_milk": "0.9–1.2"
+   },
+   {
+    "group": "Minerals",
+    "component": "Potassium",
+    "unit": "g/kg",
+    "bovine_colostrum": "1.4–2.8",
+    "mature_milk": "1.5–1.7"
+   },
+   {
+    "group": "Minerals",
+    "component": "Sodium",
+    "unit": "g/kg",
+    "bovine_colostrum": "0.7–1.1",
+    "mature_milk": "0.4"
+   },
+   {
+    "group": "Minerals",
+    "component": "Magnesium",
+    "unit": "g/kg",
+    "bovine_colostrum": "0.4–0.7",
+    "mature_milk": "0.1"
+   },
+   {
+    "group": "Minerals",
+    "component": "Zinc",
+    "unit": "mg/kg",
+    "bovine_colostrum": "11.6–38.1",
+    "mature_milk": "3.0–6.0"
+   },
+   {
+    "group": "Vitamins",
+    "component": "Thiamin (B1)",
+    "unit": "µg/mL",
+    "bovine_colostrum": "0.58–0.90",
+    "mature_milk": "0.4–0.5"
+   },
+   {
+    "group": "Vitamins",
+    "component": "Riboflavin (B2)",
+    "unit": "µg/mL",
+    "bovine_colostrum": "4.55–4.83",
+    "mature_milk": "1.5–1.7"
+   },
+   {
+    "group": "Vitamins",
+    "component": "Niacin (B3)",
+    "unit": "µg/mL",
+    "bovine_colostrum": "0.34–0.96",
+    "mature_milk": "0.8–0.9"
+   },
+   {
+    "group": "Vitamins",
+    "component": "Cobalamin (B12)",
+    "unit": "µg/mL",
+    "bovine_colostrum": "0.05–0.60",
+    "mature_milk": "0.004–0.006"
+   },
+   {
+    "group": "Vitamins",
+    "component": "Vitamin A",
+    "unit": "µg/100 mL",
+    "bovine_colostrum": "25",
+    "mature_milk": "34"
+   },
+   {
+    "group": "Vitamins",
+    "component": "Vitamin D",
+    "unit": "IU/g fat",
+    "bovine_colostrum": "0.89–1.81",
+    "mature_milk": "0.41"
+   },
+   {
+    "group": "Vitamins",
+    "component": "Tocopherol (E)",
+    "unit": "µg/g",
+    "bovine_colostrum": "2.92–5.63",
+    "mature_milk": "0.06"
+   },
+   {
+    "group": "Immunoglobulins",
+    "component": "IgG1",
+    "unit": "g/L",
+    "bovine_colostrum": "34.0–87.0",
+    "mature_milk": "0.31–0.40"
+   },
+   {
+    "group": "Immunoglobulins",
+    "component": "IgG2",
+    "unit": "g/L",
+    "bovine_colostrum": "1.6–6.0",
+    "mature_milk": "0.03–0.08"
+   },
+   {
+    "group": "Immunoglobulins",
+    "component": "IgA",
+    "unit": "g/L",
+    "bovine_colostrum": "3.2–6.2",
+    "mature_milk": "0.04–0.06"
+   },
+   {
+    "group": "Immunoglobulins",
+    "component": "IgM",
+    "unit": "g/L",
+    "bovine_colostrum": "3.7–6.1",
+    "mature_milk": "0.03–0.06"
+   },
+   {
+    "group": "Antimicrobial proteins",
+    "component": "Lactoferrin",
+    "unit": "g/L",
+    "bovine_colostrum": "1.5–5",
+    "mature_milk": "0.02–0.75"
+   },
+   {
+    "group": "Antimicrobial proteins",
+    "component": "Lactoperoxidase",
+    "unit": "mg/L",
+    "bovine_colostrum": "11–45",
+    "mature_milk": "13–30"
+   },
+   {
+    "group": "Antimicrobial proteins",
+    "component": "Lysozyme",
+    "unit": "mg/L",
+    "bovine_colostrum": "0.14–0.7",
+    "mature_milk": "0.07–0.6"
+   }
+  ],
+  "by_hour": [
+   {
+    "hours": 0,
+    "IgG_mg_mL": 64.4,
+    "IgA_mg_mL": 13.1,
+    "IgM_mg_mL": 8.4,
+    "protein_pct": 16.8,
+    "casein_pct": 4.1,
+    "fat_pct": 6.7,
+    "lactose_pct": 2.9
+   },
+   {
+    "hours": 6,
+    "IgG_mg_mL": 59.9,
+    "IgA_mg_mL": 11.4,
+    "IgM_mg_mL": 7.3,
+    "protein_pct": 11.7,
+    "casein_pct": 3.5,
+    "fat_pct": 6.1,
+    "lactose_pct": 3.5
+   },
+   {
+    "hours": 12,
+    "IgG_mg_mL": 34.7,
+    "IgA_mg_mL": 9.3,
+    "IgM_mg_mL": 4.8,
+    "protein_pct": 6.3,
+    "casein_pct": 3.1,
+    "fat_pct": 4.4,
+    "lactose_pct": 3.9
+   },
+   {
+    "hours": 24,
+    "IgG_mg_mL": 10.3,
+    "IgA_mg_mL": 5.0,
+    "IgM_mg_mL": 3.5,
+    "protein_pct": 5.5,
+    "casein_pct": 2.9,
+    "fat_pct": 4.1,
+    "lactose_pct": 4.1
+   },
+   {
+    "hours": 48,
+    "IgG_mg_mL": 5.7,
+    "IgA_mg_mL": 3.8,
+    "IgM_mg_mL": 2.7,
+    "protein_pct": 4.8,
+    "casein_pct": 2.8,
+    "fat_pct": 3.9,
+    "lactose_pct": 4.2
+   },
+   {
+    "hours": 72,
+    "IgG_mg_mL": 3.1,
+    "IgA_mg_mL": 4.1,
+    "IgM_mg_mL": 3.1,
+    "protein_pct": null,
+    "casein_pct": null,
+    "fat_pct": null,
+    "lactose_pct": null
+   }
+  ],
+  "growth_factors_by_milking": [
+   {
+    "factor": "IGF-1",
+    "unit": "ng/mL",
+    "first_milking": "248–1,850",
+    "fifth_milking": "27.0–101"
+   },
+   {
+    "factor": "TGF-β1",
+    "unit": "ng/mL",
+    "first_milking": "12.4–42.6",
+    "fifth_milking": "0.80–3.49"
+   },
+   {
+    "factor": "TGF-β2 (activated)",
+    "unit": "ng/mL",
+    "first_milking": "150–1,150",
+    "fifth_milking": "12–71"
+   }
+  ],
+  "oligosaccharides_mg_L": [
+   {
+    "oligosaccharide": "3′-Sialyllactose (3′SL)",
+    "raw_colostrum": "341–867",
+    "mature_milk": "42–114"
+   },
+   {
+    "oligosaccharide": "6′-Sialyllactose (6′SL)",
+    "raw_colostrum": "103–243",
+    "mature_milk": "17–89"
+   },
+   {
+    "oligosaccharide": "6′-Sialyllactosamine (6′SLN)",
+    "raw_colostrum": "117–239",
+    "mature_milk": "11–170"
+   },
+   {
+    "oligosaccharide": "Disialyllactose (DSL)",
+    "raw_colostrum": "84–520",
+    "mature_milk": "4–38"
+   }
+  ]
+ },
+ "sources": [
+  [
+   "Playford & Weiser 2021, Nutrients 13(1):265, Table 1",
+   "https://pubmed.ncbi.nlm.nih.gov/33477653/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7831509/"
+  ],
+  [
+   "Riaz et al. 2026, Food Sci Anim Resour 46, Table 1",
+   "https://pubmed.ncbi.nlm.nih.gov/41925999/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13047012/"
+  ],
+  [
+   "Ginjala & Pakkanen 1998, J Immunoassay",
+   "https://pubmed.ncbi.nlm.nih.gov/9682131/",
+   ""
+  ],
+  [
+   "Pakkanen 1998, J Immunoassay",
+   "https://pubmed.ncbi.nlm.nih.gov/9530609/",
+   ""
+  ],
+  [
+   "Silva et al. 2024, Animals 14(7):1130, Table 6",
+   "https://pubmed.ncbi.nlm.nih.gov/38612369/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11010951/"
+  ]
+ ]
+}
